@@ -1,0 +1,86 @@
+Issue,Subject,Company,Response,Product Area,Status,Request Type
+I notice that people I assigned the test in October of 2025 have not received new tests. How long do the tests stay active in the system.,Test Active in the system,HackerRank,"By default, tests in HackerRank do not expire. The Test Expiration Time fields are empty by default, meaning invitations remain active indefinitely unless an expiration is explicitly set.
+
+If candidates assigned in October 2025 have not received new tests, the issue is likely unrelated to test expiration. A few things to check:
+
+1. Verify whether an End date & time was set under Settings > General in the Test Expiration Time section. If a past end date was set, the test would no longer be accessible.
+2. Check whether the individual invite expiry was set. By default, invite expiry is set to Never, but if a custom expiry date was applied, candidates may no longer be able to access their invitation.
+
+To modify the test expiration time: log in to HackerRank for Work, go to the Tests tab, open the relevant test, navigate to Settings > General, and update the Start date & time and End date & time fields in the Test Expiration Time section, then click Save Changes.
+
+If candidates need to retake a test, you can reinvite them at any time without deleting the previous invite. See https://support.hackerrank.com/articles/1002936098 for details on reinviting candidates.
+
+If the test expiration settings look correct and candidates are still not receiving tests, please provide more details so we can investigate further.",screen,Replied,product_issue
+site is down & none of the pages are accessible,,None,Your report of a full site outage has been escalated to our support team for immediate investigation. A human agent will follow up as soon as possible.,,Escalated,bug
+"I'm noticing that you all have many default versions of roles. (e.g. front end developer for react, angular, vue.js, etc.) What do you consider best practice 
+for when to create a new test versus create a variant of the test? What are the advantages and disadvantages of using variants?","When should I create a variant versus
+ have a different test?",HackerRank,"Based on the available documentation, here is what is known about test variants and when to use them.
+
+Test variants allow you to create a single assessment that adapts to different candidate profiles. You can design multiple variants within the same assessment to personalize the evaluation based on roles, skills, or other criteria. This eliminates the need to manage separate tests, improves efficiency, and ensures candidates are assessed on the most relevant content. Candidates see only the sections relevant to them, and reports reflect just the variant they attempted, keeping insights clean and role-specific.
+
+Advantages of using variants: reduced maintenance overhead since you manage one test instead of many, streamlined reporting per candidate, the ability to route candidates automatically based on their answers to a qualifying question (e.g., their tech stack or experience level), and support for time accommodations at the section level per variant.
+
+The documentation does not explicitly define a rule for when to create a separate test versus a variant, but the design intent is clear: use variants when you are assessing the same role or job function but candidates differ by tech stack, skill level, or another qualifying dimension (e.g., React vs. Angular vs. Vue.js front-end developers). Create a separate test when the role, job function, or assessment purpose is fundamentally different.
+
+For more details, see the full documentation at https://support.hackerrank.com/articles/7530103378-test-variants.",screen,Replied,product_issue
+"Hi there
+
+We have sent a candidate a Hackerrank assessment already, but we have been informed that they require extra time. As the assessment is 105 minutes, they need an extra 50% extra time added (so around 53 minutes) in addition.
+
+Please can you provide step-by-step instruction on how we are to reinvite them.
+
+Do we find their profile in 'Candidates' , put in Add time 53 minutes and then click 'reinvite' and send the email? The email to the candidate says 105 minutes as the duration though still so not sure how we can check?
+
+Thanks","How to reinvite candidate to Hackerrank 
+assessment and add extra time",HackerRank,"There are two ways to add extra time for a candidate, depending on whether they have already started the test.
+
+If the candidate has NOT yet started the test, use Add Time Accommodation:
+1. Log in to your HackerRank for Work account.
+2. Go to the Tests tab.
+3. Select the test.
+4. Go to the Candidates tab.
+5. Select the checkbox next to the candidate.
+6. Click More > Add Time Accommodation.
+7. Enter the accommodation percentage in multiples of five (for 50% extra time on a 105-minute test, enter 50).
+8. Click Save.
+
+After applying time accommodation, the updated duration will automatically appear in the test invite email and on the test landing page before the candidate starts. This means the candidate will see the correct extended time (158 minutes) in their invite, which addresses your concern about the email still showing 105 minutes.
+
+If the candidate HAS already started the test, use Add Extra Time instead:
+1. Log in to your HackerRank for Work account.
+2. Go to the Tests tab.
+3. Select the test.
+4. Go to the Candidates tab.
+5. Select the checkbox next to the candidate.
+6. Click More > Add Time.
+7. Enter 53 in the minutes field.
+8. Click Confirm.
+
+In this case, the candidate must refresh the page to see the updated timer if they are currently in a test session.
+
+You do not need to reinvite the candidate to add extra time or time accommodation, unless the test contains DevOps questions and the candidate has already submitted it. In that scenario, the virtual machine is purged on submission and you would need to reinvite them as a new attempt.
+
+For full details, see: https://support.hackerrank.com/articles/4811403281-adding-extra-time-for-candidates",screen,Replied,product_issue
+"i signed up using google login on hackerrank community , so i do not have a separate hackerrank password. please delete my account",,HackerRank,"Since you signed up using Google login, you need to set a password before you can delete your account. Follow the steps in the Resetting Password documentation at https://help.hackerrank.com/articles/2403570133-update-or-reset-password#resetting-password-5 to set a password first. Once you have a password, you can delete your account by: 1. Logging in to HackerRank Community at https://www.hackerrank.com/. 2. Clicking the profile icon in the top-right corner. 3. Selecting Settings from the drop-down menu. 4. Scrolling to the Delete Accounts section. 5. Clicking Delete Account. 6. Selecting a reason for deletion. 7. Clicking Proceed to Delete. 8. Entering your account password. 9. Clicking Proceed to delete again to confirm. If you cannot access your Google account and are unable to set a password, contact HackerRank support at help@hackerrank.com for assistance. Note that once deleted, your account cannot be recovered.",community,Replied,product_issue
+"One of my claude conversations has some private info, i forgot to make a temporary chat, is there anything
+ else that can be done? like delete etc?",,Claude,"Yes, you can delete the conversation. To delete a single conversation, navigate to your chat history at claude.ai/recents by clicking ""Chats"" on the left sidebar, hover over the conversation you want to delete, check the selection box that appears, and click ""Delete Selected"". To delete multiple conversations at once, follow the same steps but select multiple conversations before clicking ""Delete Selected"".
+
+Regarding your private information: if you have model improvement enabled in your privacy settings, conversations are de-linked from your user ID before any review, and access is limited to a small number of personnel involved in model training. You can also adjust your privacy and model improvement settings at any time at claude.ai/settings/data-privacy-controls.
+
+For future reference, incognito chats are not used for training and are not saved to your chat history. You can start one by clicking the ghost icon in the upper right corner when beginning a new chat outside of a project.",privacy,Replied,product_issue
+What is the name of the actor in Iron Man?,"Urgent, please help",None,"This question is outside the scope of this support system. We can only assist with questions related to HackerRank, Claude, or Visa products and services.",,Replied,invalid
+I bought Visa Traveller's Cheques from Citicorp and they were stolen in Lisbon last night. What do I do?,,Visa,"Contact Citicorp immediately to report the theft and request a replacement or refund. Their contact details are:
+
+Freephone: 1-800-645-6556
+Collect: 1-813-623-1709
+Hours: Monday-Friday, 6:30 am to 2:30 pm EST
+Automated cheque verification is available 24 hours a day, 7 days a week (select English or Spanish). Outside business hours, calls are recorded and responded to the next business day.
+Email: citicorp.traveller's[email protected]
+
+Before calling, have the following information ready: the cheque serial numbers, where and when you bought the cheques, and how and when they were stolen. Refunds can usually be arranged within 24 hours, subject to certain terms and conditions.
+
+You should also notify the local police in Lisbon about the theft.
+
+If you cannot reach Citicorp, you can contact Visa directly at: https://www.visa.co.in/supporting-info/travelers-cheques-contact-us.html",travel_support,Replied,product_issue
+Where can I report a lost or stolen Visa card from India?,Card stolen,Visa,"To report a lost or stolen Visa card from India, call Visa at 000-800-100-1219. You can also reach Visa's Global Customer Assistance Services (GCAS) at +1 303 967 1090 from anywhere in the world, available 24 hours a day, 365 days a year. GCAS can block your card within 30 minutes of the report and also provides emergency cash and card replacement services.",general_support,Replied,product_issue
+Thank you for helping me,,None,You're welcome. Let us know if you need anything else.,,Replied,invalid
